@@ -2,6 +2,8 @@
 
 A private set of text tools. Open `index.html` in a browser. There is nothing to install and no server.
 
+It can also be served by GitHub Pages at <https://briansamuel-23.github.io/the-format-lab/>. Pages publishes the files on the `main` branch as they are, so every push updates the site. The empty `.nojekyll` file tells Pages to skip its own build step.
+
 ## Tools
 
 - **JSON formatter**: format, minify and sort keys; fold any object or array; search by key or value; and see element counts, value types, nesting and size.

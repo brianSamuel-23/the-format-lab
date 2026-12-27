@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Dependencies, logs and local secrets, in case the project ever has them
+node_modules/
+*.log
+.env
+.env.*
